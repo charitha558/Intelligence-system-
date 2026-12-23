@@ -1,0 +1,6 @@
+{
+  "name": "BuildIQ — AI Construction Management",
+  "description": "AI-Powered Construction Management and Intelligence System for monitoring projects, analyzing site images, estimating costs, predicting delays, managing materials and labour, analyzing documents, and generating PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
